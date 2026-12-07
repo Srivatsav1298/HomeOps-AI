@@ -1,0 +1,20 @@
+[
+  {
+    "name": "water-leak",
+    "title": "Water leaking under kitchen sink",
+    "description": "A pipe is leaking and the cabinet is getting wet.",
+    "expected": {"category": "plumbing", "priority": "medium", "requires_dispatch": false}
+  },
+  {
+    "name": "no-heat-emergency",
+    "title": "No heat in apartment",
+    "description": "The heating stopped overnight and the apartment is unsafe for my family.",
+    "expected": {"category": "hvac", "priority": "emergency", "requires_dispatch": true}
+  },
+  {
+    "name": "broken-entry-lock",
+    "title": "Broken entry lock",
+    "description": "The front door lock is broken and residents cannot secure the building.",
+    "expected": {"category": "general maintenance", "priority": "high", "requires_dispatch": true}
+  }
+]
